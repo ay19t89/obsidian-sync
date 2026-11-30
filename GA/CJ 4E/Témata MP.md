@@ -623,7 +623,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 	- $\frac{2.}{4}$ 19. století
 	- politika
 	- 
-#### I. období
+#### ==I. období==
 - cca 1775–1805
 - zachovat jazyk
 
@@ -650,7 +650,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 - dřevěné, neodpovídala požárním předpisům
 - hrálo se výhradně česky
 
-#### II. období
+#### ==II. období==
 - cca 1805–1830
 - rozvoj jazyku
 	- zvýšit úroveň vědy, umění, kultury
@@ -689,7 +689,6 @@ Shakespearovu tvorbu dělíme na 2 části:
 - lyricko-epické básně
 
 ---
-
 ## Vrchol národního obrození
 
 #### III. období
@@ -698,3 +697,16 @@ Shakespearovu tvorbu dělíme na 2 části:
 	- od jazyka a kultury k politice
 
 
+---
+>> 02.12.2026
+**Česká literatura v 50.–70. letech 19. století**
+## Májovci
+
+- ($\frac{2.}{2}$ 19.) století
+- cíl: modernizace české literatury a umělecká svoboda
+- žánry: povídka, román, poezie
+
+#### Autoři
+- **Jan Neruda (1834–1891)**
+	- *Povídky malostranské*
+	- *Písně komické*
