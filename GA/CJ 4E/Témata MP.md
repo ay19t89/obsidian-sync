@@ -728,3 +728,6 @@ Shakespearovu tvorbu dělíme na 2 části:
 	#díla 
 	- *Kříž u potoka*
 	- *Vesničky román*
+
++ **Jakub Arbes (18³0–1914)**
+	+ prozaik, tvůrce žánru `romaneto`)
