@@ -609,118 +609,30 @@ Shakespearovu tvorbu dělíme na 2 části:
 ## Národní obrození
 
 - ($\frac{3.}{3}$ 18.) – ($\frac{1.}{2}$ 19.) století
-- proces obnovení jazyka
-- emancipace národa
+- obnova jazyku, záchrana národa
 
-**Proces národního obrození (70–80 let)** 
-- I. období
-	- $\frac{4.}{4}$ 18. století
-	- jazyk
-- II. období
-	- $\frac{1.}{4}$ 19. století
-	- rozvoj
-- III. období
-	- $\frac{2.}{4}$ 19. století
-	- politika
-
-#### ==I. období==
+#### I. období
 - cca 1775–1805
-- zachovat jazyk
-
-**Noviny**
-- hlavní forma
-- dostupnost,  lehká distribuce
-- nižší cena
+- emancipace - zachovat jazyk
 
 **Autoři**
 - **Josef Dobrovský**
-	- jazykovědec, historik
-	#díla 
-	- *Zevrubná mluvnice jazyka českého*
-	- *Dějiny české řeči a literatury*
-
-- **Václav Matěj Kramerius**
-	- noviny české
-
+- **Václav Matěj Krameius**
 - **Václav Tham**
-	- divadlo
 
-**První divadlo Bouda**
-- stalo na Koňském trhu (Václavské náměstí)
-- dřevěné, neodpovídala požárním předpisům
-- hrálo se výhradně česky
-
-#### ==II. období==
+#### II. období
 - cca 1805–1830
 - rozvoj jazyku
-	- zvýšit úroveň vědy, umění, kultury
-
-**Myšlenka slovanské vzájemnosti**
-- spojení Čechů a Slováků
-- podobná kultura a jazyk
 
 **Autoři**
-- **František Ladislav Čelakovský (1799–1852)**
-	- poezie
-	#díla
-	- *Ohlas písně ruských*
-		- 26 epických básni
-		- motivy: hrdinství, boje, vlastenectví, ruská krajina
-	- *Ohlas písně českých*
-		- 56 básni, lyrické
-		- témata: láska, lidový život, česká příroda
-
-- **Jan Kollár**
-	- poezie
-	#díla
-	- *Slávy dcery*
-		- sbírka básni
-		- Slávie je slovanská bohyně
-		- dcerou Slavií je každá slovanská dívka
-
+- **František Ladislav Čelakovský**
+- **Ján Kollár**
 - **Václav Kliment Klicpera**
-	- *Veselohra na mostě*
-		- převážně krátké, jednoduché hry
-	- *Hadrián z Římsů*
-
-#### Rukopisy
-- královédvorský
-- zelenohorský
-- lyricko-epické básně
 
 ---
+
 ## Vrchol národního obrození
 
 #### III. období
 - cca 1830–1848
-- politika
-	- od jazyka a kultury k politice
 
-
----
->> 02.12.2026
-**Česká literatura v 50.–70. letech 19. století**
-## Májovci
-
-- ($\frac{2.}{2}$ 19.) století
-- cíl: modernizace české literatury
-- žánry: povídka, román, poezie
-
-#### Autoři
-- **Jan Neruda (1834–1891)**
-	- básník, prozaik, novinář
-	- celý život sám, neměl vztahy
-	#díla
-	- *Povídky malostranské*
-		- próza, povídky
-	- *Písně komické*
-	- fejetony
-
-- **Vítězslav Hálek (1835–1874)**
-	- básník, prozaik, dramatik
-	#díla
-	- *Večerní písně (1859)*
-		- poezie
-
-- **Karolína Světlá**
-	- prozaik
