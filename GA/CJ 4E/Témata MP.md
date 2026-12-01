@@ -712,15 +712,19 @@ Shakespearovu tvorbu dělíme na 2 části:
 	- celý život sám, neměl vztahy
 	#díla
 	- *Povídky malostranské*
-		- próza, povídky
+		- próza, soubor povídek
 	- *Písně komické*
+		- sbírka básní
 	- fejetony
 
 - **Vítězslav Hálek (1835–1874)**
 	- básník, prozaik, dramatik
 	#díla
 	- *Večerní písně (1859)*
-		- poezie
+		- poezie, básnická sbírka
 
-- **Karolína Světlá**
-	- prozaik
+- **Karolína Světlá (1830–1899)**
+	- prozaička, autor próz se silnými ženskými postavami
+	#díla 
+	- *Kříž u potoka*
+	- *Vesničky román*
