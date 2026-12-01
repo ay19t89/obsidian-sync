@@ -703,10 +703,17 @@ Shakespearovu tvorbu dělíme na 2 části:
 ## Májovci
 
 - ($\frac{2.}{2}$ 19.) století
-- cíl: modernizace české literatury a umělecká svoboda
+- cíl: modernizace české literatury
 - žánry: povídka, román, poezie
 
 #### Autoři
 - **Jan Neruda (1834–1891)**
+	- básník, prozaik, novinář
+	#díla
 	- *Povídky malostranské*
+		- próza, povídky
 	- *Písně komické*
+	- fejetony
+
+- **Vítězslav Hálek**
+	- básník, prozaik, dramatik
