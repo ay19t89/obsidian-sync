@@ -622,7 +622,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 - III. období
 	- $\frac{2.}{4}$ 19. století
 	- politika
-	- 
+
 #### ==I. období==
 - cca 1775–1805
 - zachovat jazyk
@@ -709,11 +709,18 @@ Shakespearovu tvorbu dělíme na 2 části:
 #### Autoři
 - **Jan Neruda (1834–1891)**
 	- básník, prozaik, novinář
+	- celý život sám, neměl vztahy
 	#díla
 	- *Povídky malostranské*
 		- próza, povídky
 	- *Písně komické*
 	- fejetony
 
-- **Vítězslav Hálek**
+- **Vítězslav Hálek (1835–1874)**
 	- básník, prozaik, dramatik
+	#díla
+	- *Večerní písně (1859)*
+		- poezie
+
+- **Karolína Světlá**
+	- prozaik
