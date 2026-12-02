@@ -1,7 +1,10 @@
 ```mermaid
+---
+displayMode: compact
+---
 gantt
-    dateFormat  YYYY
-    title       Časové zařazení literatury
+    dateFormat YYYY
+    title      Časové zařazení literatury
 
 	NO: 1775, 1848
 	májovci: 1850, 1870
@@ -12,6 +15,7 @@ gantt
 	NO III.: 1830, 1848
     
 ```
+
 
 NO = národní obrození
 R+L = ruchovci a lumírovci
@@ -766,8 +770,10 @@ Shakespearovu tvorbu dělíme na 2 části:
 	- *Vesničky román*
 
 + **Jakub Arbes (1830–1914)**
-	- prozaik, tvůrce žánru ==`romaneto`==
-		- romaneto
+	- prozaik, tvůrce žánru ==romaneto==
+		- `romaneto`
+			- kratší než román, s dramatickým dějem
+			- má záhadu a pointu
 	#díla 
 	- *Svatý Xaverius*
 
