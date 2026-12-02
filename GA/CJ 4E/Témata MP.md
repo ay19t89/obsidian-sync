@@ -3,11 +3,18 @@ gantt
     dateFormat  YYYY
     title       Časové zařazení literatury
 
-	národní obrození: 1775, 1848
-
-    májovci: 1850, 1870
-    ruchovci a lumírovci: 1867, 1880
+	NO: 1775, 1848
+	májovci: 1850, 1870
+    R+L: 1867, 1880
+    
+	NO I.: 1775, 1805
+	NO II.: 1805, 1830
+	NO III.: 1830, 1848
+    
 ```
+
+NO = národní obrození
+R+L = ruchovci a lumírovci
 
 ---
 >> 02.09.2026
