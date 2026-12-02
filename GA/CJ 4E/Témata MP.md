@@ -1,3 +1,15 @@
+```mermaid
+gantt
+    dateFormat  YYYY
+    title       Časové zařazení literatury
+
+    májovci: 1850, 1870
+
+    ruchovci a lumírovci: 1870, 1880
+```
+
+
+---
 >> 02.09.2026
 ## Literární pojmy
 
@@ -704,6 +716,9 @@ Shakespearovu tvorbu dělíme na 2 části:
 
 - ($\frac{2.}{2}$ 19.) století
 - cíl: modernizace české literatury
+- témata: běžný život
+- almanach Máj
+	- sborník (sbírka od více autorů)
 
 **Žánry**
 - povídka - krátký příběh
@@ -741,7 +756,8 @@ Shakespearovu tvorbu dělíme na 2 části:
 	- *Svatý Xaverius*
 
 ## Ruchovci
-- 70.–
+
+- 70.–80. letech 19. století
 
 #### Autoři
 - **Svatopluk Čech**
@@ -750,3 +766,5 @@ Shakespearovu tvorbu dělíme na 2 části:
 	- kritizoval společenské nedostatky
 	#díla
 	- Leštinský kovář
+
+
