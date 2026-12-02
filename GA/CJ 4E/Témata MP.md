@@ -735,7 +735,18 @@ Shakespearovu tvorbu dělíme na 2 části:
 		- román
 	- *Vesničky román*
 
-+ **Jakub Arbes (18³0–1914)**
++ **Jakub Arbes (1830–1914)**
 	- prozaik, tvůrce žánru `romaneto`
 	#díla 
 	- *Svatý Xaverius*
+
+## Ruchovci
+- 70.–
+
+#### Autoři
+- **Svatopluk Čech**
+	- básník, prozaik
+	- vlastenecká a satirická tvorba
+	- kritizoval společenské nedostatky
+	#díla
+	- Leštinský kovář
