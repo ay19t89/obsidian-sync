@@ -728,7 +728,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 
 - ($\frac{2.}{2}$ 19.) století
 - cíl: modernizace české literatury
-- almanach Máj
+- almanach Máj (1858)
 	- sborník (sbírka od více autorů)
 
 **Charakteristické rysy**
@@ -780,6 +780,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 ### Ruchovci
 
 - 70.–80. letech 19. století
+- almanach Ruch (1868)
 
 #### Autoři
 - **Svatopluk Čech**
