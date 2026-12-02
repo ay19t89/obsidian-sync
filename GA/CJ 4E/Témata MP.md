@@ -704,7 +704,11 @@ Shakespearovu tvorbu dělíme na 2 části:
 
 - ($\frac{2.}{2}$ 19.) století
 - cíl: modernizace české literatury
-- žánry: povídka, román, poezie
+
+**Žánry**
+- povídka - krátký příběh
+- román - rozsáhlý příběh
+- poezie - básně
 
 #### Autoři
 - **Jan Neruda (1834–1891)**
@@ -724,10 +728,14 @@ Shakespearovu tvorbu dělíme na 2 části:
 		- poezie, básnická sbírka
 
 - **Karolína Světlá (1830–1899)**
-	- prozaička, autor próz se silnými ženskými postavami
+	- prozaička
+	- autor próz se silnými ženskými postavami
 	#díla 
 	- *Kříž u potoka*
+		- román
 	- *Vesničky román*
 
 + **Jakub Arbes (18³0–1914)**
-	+ prozaik, tvůrce žánru `romaneto`)
+	- prozaik, tvůrce žánru `romaneto`
+	#díla 
+	- *Svatý Xaverius*
