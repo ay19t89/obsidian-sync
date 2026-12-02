@@ -3,11 +3,11 @@ gantt
     dateFormat  YYYY
     title       Časové zařazení literatury
 
+	národní obrození: 1775, 1848
+
     májovci: 1850, 1870
-
-    ruchovci a lumírovci: 1870, 1880
+    ruchovci a lumírovci: 1867, 1880
 ```
-
 
 ---
 >> 02.09.2026
@@ -635,7 +635,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 	- $\frac{2.}{4}$ 19. století
 	- politika
 
-#### ==I. období==
+### ==I. období==
 - cca 1775–1805
 - zachovat jazyk
 
@@ -644,7 +644,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 - dostupnost,  lehká distribuce
 - nižší cena
 
-**Autoři**
+#### Autoři
 - **Josef Dobrovský**
 	- jazykovědec, historik
 	#díla 
@@ -662,7 +662,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 - dřevěné, neodpovídala požárním předpisům
 - hrálo se výhradně česky
 
-#### ==II. období==
+### ==II. období==
 - cca 1805–1830
 - rozvoj jazyku
 	- zvýšit úroveň vědy, umění, kultury
@@ -671,7 +671,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 - spojení Čechů a Slováků
 - podobná kultura a jazyk
 
-**Autoři**
+#### Autoři
 - **František Ladislav Čelakovský (1799–1852)**
 	- poezie
 	#díla
@@ -711,14 +711,22 @@ Shakespearovu tvorbu dělíme na 2 části:
 
 ---
 >> 02.12.2026
-**Česká literatura v 50.–70. letech 19. století**
-## Májovci
+
+## Česká literatura v 50.–70. letech 19. století
+### Májovci
 
 - ($\frac{2.}{2}$ 19.) století
 - cíl: modernizace české literatury
-- témata: běžný život
 - almanach Máj
 	- sborník (sbírka od více autorů)
+
+**Charakteristické rysy**
+- témata
+	- běžný život
+- světovost
+	- nadčasovost, obecnost
+- vztah k Lidové slovesnosti
+- reprezentuje Jan Neruda
 
 **Žánry**
 - povídka - krátký příběh
@@ -743,19 +751,20 @@ Shakespearovu tvorbu dělíme na 2 části:
 		- poezie, básnická sbírka
 
 - **Karolína Světlá (1830–1899)**
-	- prozaička
-	- autor próz se silnými ženskými postavami
+	- prozaička, píše ==romány==
+	- ženské hrdinky s dobrým koncem
 	#díla 
 	- *Kříž u potoka*
 		- román
 	- *Vesničky román*
 
 + **Jakub Arbes (1830–1914)**
-	- prozaik, tvůrce žánru `romaneto`
+	- prozaik, tvůrce žánru ==`romaneto`==
+		- romaneto
 	#díla 
 	- *Svatý Xaverius*
 
-## Ruchovci
+### Ruchovci
 
 - 70.–80. letech 19. století
 
@@ -765,6 +774,6 @@ Shakespearovu tvorbu dělíme na 2 části:
 	- vlastenecká a satirická tvorba
 	- kritizoval společenské nedostatky
 	#díla
-	- Leštinský kovář
+	- *Leštinský kovář*
 
 
