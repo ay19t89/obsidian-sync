@@ -764,7 +764,7 @@ Shakespearovu tvorbu dělíme na 2 části:
 - **Karolína Světlá (1830–1899)**
 	- prozaička, píše ==romány==
 	- ženské hrdinky s dobrým koncem
-	#díla 
+	#díla
 	- *Kříž u potoka*
 		- román
 	- *Vesničky román*
@@ -774,12 +774,12 @@ Shakespearovu tvorbu dělíme na 2 části:
 		- `romaneto`
 			- kratší než román, s dramatickým dějem
 			- má záhadu a pointu
-	#díla 
+	#díla
 	- *Svatý Xaverius*
 
 ### Ruchovci
 
-- 70.–80. letech 19. století
+- 70.–80. léta 19. století
 - almanach Ruch (1868)
 
 #### Autoři
@@ -790,4 +790,5 @@ Shakespearovu tvorbu dělíme na 2 části:
 	#díla
 	- *Leštinský kovář*
 
+### Lumírovci
 
