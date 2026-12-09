@@ -792,3 +792,19 @@ Shakespearovu tvorbu dělíme na 2 části:
 
 ### Lumírovci
 
+
+---
+>> 09.12.2026
+
+## Český realismus
+
+- $\frac{2.}{2}$ 19. století
+- zobrazuje život, společnost, mezilidské vztahy
+- nezobrazuje ideální společnost
+
+#### Venkovská tematika
+- život na vesnici
+
+#### Autoři
+> předchůdci realismu v české literatuře
+- Božena Němcová 
