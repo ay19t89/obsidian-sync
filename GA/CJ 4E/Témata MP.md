@@ -807,4 +807,17 @@ Shakespearovu tvorbu dělíme na 2 části:
 
 #### Autoři
 > předchůdci realismu v české literatuře
-- Božena Němcová 
+
+- **Božena Němcová (1820–1862)**
+	- zajímala se o lidové tradice, zvyky, vztahy
+	- v jejich dílech jsou realistické prvky
+	#díla 
+	- *Babička*
+		- román
+		- příběh života na venkově
+
+- **Karel Havlíček Borovský (1821–1856)**
+	- novinář, básník, satirik
+	- kritizoval společnost, politiku, církev
+	- 
+
