@@ -799,13 +799,13 @@ Shakespearovu tvorbu dělíme na 2 části:
 ## Český realismus
 
 - $\frac{2.}{2}$ 19. století
-- zobrazuje život, společnost, mezilidské vztahy
+- zobrazuje život, celou společnost
 - nezobrazuje ideální společnost
 
 #### Venkovská tematika
 - život na vesnici
 
-#### Autoři
+#### Autoři z realismu
 > předchůdci realismu v české literatuře
 
 - **Božena Němcová (1820–1862)**
@@ -819,5 +819,11 @@ Shakespearovu tvorbu dělíme na 2 části:
 - **Karel Havlíček Borovský (1821–1856)**
 	- novinář, básník, satirik
 	- kritizoval společnost, politiku, církev
-	- 
+	- používal ironii, humor, satiru
+	#díla 
+	- *Tyrolské elegie*
+		- satirická skladba
+		- o jeho zatčení a deportaci
 
+- Karel Václav Rais
+	- český realistický spisovatel
