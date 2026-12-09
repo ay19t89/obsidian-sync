@@ -1,24 +1,3 @@
-```mermaid
----
-displayMode: compact
----
-gantt
-    dateFormat YYYY
-    title      Časové zařazení literatury
-
-	NO: 1775, 1848
-	májovci: 1850, 1870
-    R+L: 1867, 1880
-    
-	NO I.: 1775, 1805
-	NO II.: 1805, 1830
-	NO III.: 1830, 1848
-    
-```
-
-
-NO = národní obrození
-R+L = ruchovci a lumírovci
 
 ---
 >> 02.09.2026
@@ -724,6 +703,27 @@ Shakespearovu tvorbu dělíme na 2 části:
 >> 02.12.2026
 
 ## Česká literatura v 50.–70. letech 19. století
+```mermaid
+---
+displayMode: compact
+---
+gantt
+    dateFormat YYYY
+    title      Časové zařazení literatury
+
+	NO: 1775, 1848
+	májovci: 1850, 1870
+    R+L: 1867, 1880
+    
+	NO I.: 1775, 1805
+	NO II.: 1805, 1830
+	NO III.: 1830, 1848
+    
+```
+
+NO = národní obrození
+R+L = ruchovci a lumírovci
+
 ### Májovci
 
 - ($\frac{2.}{2}$ 19.) století
@@ -796,14 +796,38 @@ Shakespearovu tvorbu dělíme na 2 části:
 ---
 >> 09.12.2026
 
+```mermaid
+---
+displayMode: compact
+---
+gantt
+    dateFormat YYYY
+    title      Časové zařazení literatury
+
+	NO: 1775, 1848
+	májovci: 1850, 1870
+    R+L: 1867, 1880
+    
+	NO I.: 1775, 1805
+	NO II.: 1805, 1830
+	NO III.: 1830, 1848
+    
+```
+
+
+NO = národní obrození
+R+L = ruchovci a lumírovci
 ## Český realismus
 
 - $\frac{2.}{2}$ 19. století
-- zobrazuje život, celou společnost
-- nezobrazuje ideální společnost
+	- 30.–90. léta 19. století
+- zobrazuje každodenní život, celou společnost, lidskou psychiku
+- bez idealizace společnosti
 
 #### Venkovská tematika
-- život na vesnici
+- podle vlastního regionu
+- každodenní život na vesnici
+- majetkové spory, generační konflikty
 
 #### Autoři z realismu
 > předchůdci realismu v české literatuře
