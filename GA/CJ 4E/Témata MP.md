@@ -840,4 +840,5 @@ Shakespearovu tvorbu dělíme na 2 části:
 	- *Kalibův zločin*
 		- psychologický román
 		- o majetku, rodinných sporech
+		- kritika tvrdohlavosti, pýchy
 
