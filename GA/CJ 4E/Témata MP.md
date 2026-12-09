@@ -825,5 +825,19 @@ Shakespearovu tvorbu dělíme na 2 části:
 		- satirická skladba
 		- o jeho zatčení a deportaci
 
-- Karel Václav Rais
+- **Ladislav Stroupežnický (1850–1892)**
+	- český prozaik, dramatik
+	#díla 
+	- *Naši furianti (1887)*
+		- vesnická komedie
+		- spor dvou hlavních uchazečů
+
+#### Autoři
+
+- **Karel Václav Rais (1859–1926)**
 	- český realistický spisovatel
+	#díla 
+	- *Kalibův zločin*
+		- psychologický román
+		- o majetku, rodinných sporech
+
